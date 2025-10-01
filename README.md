@@ -187,7 +187,8 @@ here. To work with this project locally:
 
 1. **Fork the repository** on GitHub by clicking the "Fork" button
 2. **Clone your fork** locally:
+
    ```bash
-   git clone https://github.com/YOUR_USERNAME/junior-bootcamp-react.git
-   cd junior-bootcamp-react
+   git clone https://github.com/YOUR_USERNAME/FORK_NAME.git
+   cd FORK_NAME
    ```
