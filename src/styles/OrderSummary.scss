@@ -1,0 +1,25 @@
+.page.order-summary {
+  margin-top: 0;
+  text-align: start;
+
+  h2 {
+    font-size: 1.25rem;
+  }
+
+  p {
+    margin-bottom: 0;
+  }
+
+  a {
+    margin-top: 1rem;
+    text-align: center;
+    display: block;
+  }
+
+  .items {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    width: 100%;
+    row-gap: 0.5rem;
+  }
+}

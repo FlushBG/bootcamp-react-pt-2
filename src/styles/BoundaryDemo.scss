@@ -1,0 +1,27 @@
+.error {
+  background-color: #2d1b1b;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+
+  h4 {
+    color: #f87171;
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+  }
+
+  p {
+    color: #fca5a5;
+    margin-bottom: 1.25rem;
+    line-height: 1.25;
+  }
+
+  button {
+    background-color: #ef4444;
+    color: white;
+
+    &:hover {
+      background-color: #dc2626;
+    }
+  }
+}
