@@ -47,7 +47,7 @@ const reducer = (state: State, action: Action): State => {
   }
 };
 
-export const Form = () => {
+export const FormReducer = () => {
   const navigate = useNavigate();
   const [state, dispatch] = useReducer(reducer, {
     apples: 0,
